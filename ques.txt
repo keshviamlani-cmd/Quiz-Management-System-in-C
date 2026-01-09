@@ -1,0 +1,219 @@
+ID: 1
+Question: Which of the following is not an OOP language?
+A: C++
+B: C
+C: Java
+D: Python
+Correct: B
+Difficulty: 1
+Topic: theory
+
+ID: 3
+Question: What will be the value of x, if: int x=4+2%-8 ?
+A: -6
+B: 6
+C: 4
+D: none
+Correct: B
+Difficulty: 2
+Topic: output based
+
+ID: 2
+Question: Which of the following is used for %d ?
+A: float
+B: double
+C: int 
+D: char
+Correct: C
+Difficulty: 1
+Topic: theory
+
+ID: 5
+Question: What is int datatype?
+A: Stores integer value
+B: Stores float value
+C: Stores char value
+D: Stores decimal value
+Correct: A
+Difficulty: 3
+Topic: theory
+
+ID: 4
+Question: Which of the following is a valid C variable name?
+A: int
+B: float
+C: total_amount
+D: double
+Correct: C
+Difficulty: 2
+Topic: theory
+
+ID: 10
+Question: What is the size of int in C (on most modern compilers)?
+A: - 2 bytes
+B: 4 bytes
+C: 8 bytes
+D: Compiler Dependent
+Correct: D
+Difficulty: 2
+Topic: theory
+
+ID: 7
+Question: Which of the following is used to comment a single line in C?
+A: //comment
+B: /*comment*/
+C: #comment
+D: --comment
+Correct: A
+Difficulty: 1
+Topic: theory
+
+ID: 6
+Question: What will printf("%d", 5/2); output?
+A: 2.5
+B: 2
+C: 3
+D: Error
+Correct: B
+Difficulty: 1
+Topic: output based
+
+ID: 8
+Question: Which of the following is not a valid storage class in C?
+A: auto
+B: register
+C: static
+D: volatile
+Correct: D
+Difficulty: 3
+Topic: theory
+
+ID: 9
+Question: Which operator is used to access the value at an address in C?
+A: &
+B: ->
+C: .
+D: *
+Correct: D
+Difficulty: 2
+Topic: pointer
+
+ID: 11
+Question: Which of the following functions is used to read a string from the user?
+A: scanf()
+B: gets()
+C: fgets()
+D: All of the above
+Correct: D
+Difficulty: 2
+Topic: theory
+
+ID: 12
+Question: What is the output of printf("%c", 65);?
+A: 65
+B: A
+C: Error
+D: ASCII
+Correct: A
+Difficulty: 3
+Topic: output based
+
+ID: 14
+Question: Which keyword is used to define a constant in C?
+A: const
+B: #define
+C: static
+D: Both A and B
+Correct: D
+Difficulty: 3
+Topic: theory
+
+ID: 13
+Question: What happens if a function is called but not declared in C?
+A: Compiler throws an error
+B: Function executes normally
+C: it is treated as void
+D: Compiler assumes it returns int
+Correct: A
+Difficulty: 3
+Topic: Function
+
+ID: 17
+Question: Which of the following is not a loop in C?
+A: for
+B: while
+C: do-while
+D: repeat-until
+Correct: D
+Difficulty: 1
+Topic: Loop
+
+ID: 15
+Question: What is the output of printf("%d", sizeof(char));?
+A: 1
+B: 2
+C: 4
+D: Compiler dependent
+Correct: A
+Difficulty: 2
+Topic: output based
+
+ID: 16
+Question: Which function is used to allocate memory dynamically in C?
+A: malloc()
+B: calloc()
+C: realloc()
+D: All of the above
+Correct: D
+Difficulty: 2
+Topic: Dynamic
+
+ID: 19
+Question: Which of the following is true about arrays in C?
+A: Index starts from 1
+B: Index starts from 0
+C: Index starts from -1
+D: Index can start from any number
+Correct: B
+Difficulty: 1
+Topic: Arrays
+
+ID: 20
+Question: Which of the following is not a valid pointer declaration?
+A: int *p;
+B: float *q;
+C: int &s;
+D: char *r;
+Correct: D
+Difficulty: 1
+Topic: pointer
+
+ID: 18
+Question: What is the output of printf("%d", 10 == 20);?
+A: 10
+B: 20
+C: 0
+D: 1
+Correct: C
+Difficulty: 2
+Topic: output based
+
+ID: 21
+Question: Which of the following is the correct way to declare a function prototype in C?
+A: function sum(int a, int b);
+B: declare sum(int a, int b);
+C: int sum(a, b);
+D: int sum(int,int);
+Correct: D
+Difficulty: 2
+Topic: Function
+
+ID: 22
+Question: What happens if a function is called but not declared in C?
+A: Compiler throws an error
+B: Function executes normally
+C: It is treated as void
+D: Compiler assumess it returns int
+Correct: a
+Difficulty: 1
+Topic: Function
